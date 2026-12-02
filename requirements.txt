@@ -4,3 +4,4 @@ uvicorn
 python-multipart
 opencv-python-headless
 numpy
+huggingface_hub

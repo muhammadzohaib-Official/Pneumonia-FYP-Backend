@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Deep learning models
+*.keras
+*.h5
+*.hdf5
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
